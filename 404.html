@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12090c">
+  <meta name="description" content="The Last Transmission — an abandoned radio station receiving a signal from a missing destination.">
+
+  <title>Signal Lost | The Last Transmission</title>
+
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/recovery.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/secrets.js" defer></script>
+</head>
+
+<body>
+  <main class="station">
+
+    <header class="station-header">
+      <div class="station-brand">
+        <span class="recording-dot"></span>
+        <span>THE LAST TRANSMISSION</span>
+      </div>
+
+      <span class="station-number">STATION 04-A</span>
+    </header>
+
+    <section class="signal-section">
+      <p class="eyebrow">INCOMING TRANSMISSION // 404</p>
+
+      <h1>SIGNAL LOST.<br>
+        <span>THE STATION REMEMBERS.</span>
+      </h1>
+
+      <p class="signal-status">
+        <span class="signal-light"></span>
+        RECEIVER ACTIVE — NO DESTINATION FOUND
+      </p>
+
+      <div class="missing-address">
+        <span class="field-label">UNREACHABLE ADDRESS</span>
+        <code id="missing-url">Detecting signal...</code>
+      </div>
+    </section>
+
+    <section class="receiver-section" aria-labelledby="receiver-title">
+      <div class="receiver-heading">
+        <span class="eyebrow">SHORTWAVE RECEIVER</span>
+        <span class="receiver-status">POWER ON</span>
+      </div>
+
+      <h2 id="receiver-title">87.404 <span>MHz</span></h2>
+
+      <div class="frequency-scale" aria-label="Frequency scale">
+        <span>87.0</span>
+        <span>87.2</span>
+        <span class="active-frequency">87.404</span>
+        <span>87.6</span>
+        <span>87.8</span>
+      </div>
+
+      <p class="broadcast-message" id="broadcast-message" aria-live="polite">
+        The address has gone silent.<br>
+        One final transmission remains.
+      </p>
+
+      <button class="tune-button" id="tune-button" type="button">
+        TUNE THE RECEIVER
+      </button>
+    </section>
+
+    <section class="recovery-section">
+      <p class="eyebrow">YOUR WAY BACK IS STILL OPEN</p>
+
+      <a class="home-button" href="/">
+        RETURN TO BASE <span aria-hidden="true">→</span>
+      </a>
+
+      <p class="station-footer">
+        TRANSMISSION 04-A · END OF LINE
+      </p>
+    </section>
+
+  </main>
+</body>
+</html>
