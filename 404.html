@@ -5,84 +5,110 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#12090c">
-  <meta name="description" content="The Last Transmission — an abandoned radio station receiving a signal from a missing destination.">
+  <meta name="description" content="404 Page Not Found. Discover the last transmission from Station 04-A.">
 
-  <title>Signal Lost | The Last Transmission</title>
+  <title>404 — Page Not Found | THE LAST TRANSMISSION</title>
 
   <link rel="stylesheet" href="/assets/css/styles.css">
+
   <script src="/assets/js/recovery.js" defer></script>
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/secrets.js" defer></script>
 </head>
 
 <body>
-  <main class="station">
 
+  <div class="station">
+
+    <!-- STATION HEADER -->
     <header class="station-header">
       <div class="station-brand">
-        <span class="recording-dot"></span>
-        <span>THE LAST TRANSMISSION</span>
+        THE LAST TRANSMISSION
       </div>
 
-      <span class="station-number">STATION 04-A</span>
+      <p class="station-number">STATION 04-A</p>
     </header>
 
-    <section class="signal-section">
-      <p class="eyebrow">INCOMING TRANSMISSION // 404</p>
+    <main>
 
-      <h1>SIGNAL LOST.<br>
-        <span>THE STATION REMEMBERS.</span>
-      </h1>
+      <!-- PART 1: REAL 404 ERROR -->
+      <section class="signal-section">
 
-      <p class="signal-status">
-        <span class="signal-light"></span>
-        RECEIVER ACTIVE — NO DESTINATION FOUND
-      </p>
+        <p class="eyebrow">INCOMING SIGNAL · HTTP STATUS 404</p>
 
-      <div class="missing-address">
-        <span class="field-label">UNREACHABLE ADDRESS</span>
-        <code id="missing-url">Detecting signal...</code>
-      </div>
-    </section>
+        <h1>
+          THE ADDRESS HAS GONE SILENT.
+        </h1>
 
-    <section class="receiver-section" aria-labelledby="receiver-title">
-      <div class="receiver-heading">
-        <span class="eyebrow">SHORTWAVE RECEIVER</span>
-        <span class="receiver-status">POWER ON</span>
-      </div>
+        <p class="signal-status">
+          404 — PAGE NOT FOUND
+        </p>
 
-      <h2 id="receiver-title">87.404 <span>MHz</span></h2>
+        <p>
+          This page doesn't exist. The address may be incorrect
+          or the page may have moved.
+        </p>
 
-      <div class="frequency-scale" aria-label="Frequency scale">
-        <span>87.0</span>
-        <span>87.2</span>
-        <span class="active-frequency">87.404</span>
-        <span>87.6</span>
-        <span>87.8</span>
-      </div>
+        <div class="missing-address">
+          <span class="field-label">UNREACHABLE ADDRESS</span>
 
-      <p class="broadcast-message" id="broadcast-message" aria-live="polite">
-        The address has gone silent.<br>
-        One final transmission remains.
-      </p>
+          <code id="missing-url">
+            The requested address could not be found.
+          </code>
+        </div>
 
-      <button class="tune-button" id="tune-button" type="button">
-        TUNE THE RECEIVER
-      </button>
-    </section>
+      </section>
 
-    <section class="recovery-section">
-      <p class="eyebrow">YOUR WAY BACK IS STILL OPEN</p>
+      <!-- IMMEDIATE WAY HOME -->
+      <section class="recovery-section">
 
-      <a class="home-button" href="/">
-        RETURN TO BASE <span aria-hidden="true">→</span>
-      </a>
+        <p class="eyebrow">YOUR WAY BACK</p>
 
-      <p class="station-footer">
-        TRANSMISSION 04-A · END OF LINE
-      </p>
-    </section>
+        <p class="plain-error">
+          You don't need to explore the transmission.
+          You can return to the homepage right now.
+        </p>
 
-  </main>
+        <a href="/" class="home-button">
+          RETURN TO BASE
+        </a>
+
+      </section>
+
+      <!-- PART 2: OPTIONAL RADIO EXPERIENCE -->
+      <section class="receiver-section">
+
+        <p class="eyebrow">OPTIONAL EXPERIENCE · STATION 04-A</p>
+
+        <h2>87.404 <span>MHz</span></h2>
+
+        <p class="active-frequency">87.404</p>
+
+        <p class="broadcast-message" id="broadcast-message" aria-live="polite">
+          A weak signal has been detected.
+          Want to explore the last transmission?
+          Tune the receiver to discover the station's final broadcast.
+        </p>
+
+        <button
+          id="tune-button"
+          class="tune-button"
+          type="button"
+        >
+          TUNE THE RECEIVER
+        </button>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="station-footer">
+      <p>STATION 04-A · TRANSMISSION END</p>
+      <p>THE SIGNAL IS STILL OUT THERE.</p>
+    </footer>
+
+  </div>
+
 </body>
 </html>
